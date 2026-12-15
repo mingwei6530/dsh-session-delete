@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Delete conversations with file cleanup",
+    "description": "Adds Delete to the conversation context menu. After confirmation it permanently removes the conversation log, attachments, caches, and search index, and cleans up workspace files newly created by the conversation. Only files created during the conversation are removed; pre-existing files that were merely edited are kept. Older conversations that predate this plugin infer generated files from their creation time. Owner-only; the confirmation shows what will be deleted."
+  }
+}
