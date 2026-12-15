@@ -4,6 +4,14 @@
 
 > English summary: adds a danger **Delete** item to the conversation context menu. Clicking it deletes immediately — there is no confirmation dialog. It removes the conversation's log, caches, search-index rows, unreferenced attachments, spill files, workspace accounting, and the workspace files newly created by that conversation. Running work is stopped first. Files that already existed and were only edited are kept.
 
+## 下载与安装
+
+1. 打开 [Releases](https://github.com/mingwei6530/dsh-session-delete/releases/latest)，下载 `dsh-session-delete-1.0.0.zip` 并解压，得到 `dsh-session-delete` 文件夹。
+2. 在 DeepSeek Harness 中打开 **插件 → 添加插件**（Plugins → Add plugin），选择解压后的 `dsh-session-delete` 文件夹并安装，确认该插件已启用。
+3. 安装后，在侧栏任意对话上右键，菜单最底部会出现红色 **删除**。
+
+也可以直接克隆或下载本仓库，然后在 **插件 → 添加插件** 中选择 `dsh-session-delete` 文件夹。
+
 ## 使用
 
 在侧栏的某个会话上右键（或按菜单键 / Shift+F10），点击最底部的 **删除**：
